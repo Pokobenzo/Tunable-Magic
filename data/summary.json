@@ -1,0 +1,149 @@
+{
+ "support_census": {
+  "p": 7,
+  "orthomorphisms": 19,
+  "supports": 13680,
+  "unphased": {
+   "0": 30,
+   "2": 3822,
+   "3": 9828
+  },
+  "x2y": {
+   "2": 30,
+   "3": 3822,
+   "4": 9828
+  }
+ },
+ "cubic_family_census": {
+  "0+0": 30,
+  "0+1": 1440,
+  "0+2": 70560,
+  "2+0": 26754,
+  "2+1": 9149868,
+  "3+0": 68796,
+  "3+1": 23528232
+ },
+ "best_one_qudit_mana": {
+  "7": 0.9022096572304792,
+  "11": 1.1185006985609776,
+  "13": 1.1656840498717926,
+  "17": 1.3084367915107864,
+  "19": 1.3541523738609629,
+  "23": 1.431564828885205,
+  "29": 1.5425051734637412,
+  "31": 1.5816329258201374,
+  "37": 1.6707385886958805
+ },
+ "local_unitary_invariants": {
+  "n_f at p=7": {
+   "0246135": 7,
+   "0251643": 31,
+   "0265314": 31,
+   "0316524": 31,
+   "0352164": 31,
+   "0361542": 31,
+   "0362514": 7,
+   "0364215": 31,
+   "0415263": 7,
+   "0431625": 31,
+   "0462531": 31,
+   "0514632": 31,
+   "0531642": 7,
+   "0532614": 31,
+   "0536241": 31,
+   "0541362": 31,
+   "0635142": 31,
+   "0642513": 31,
+   "0654321": 7
+  },
+  "7": {
+   "no phase": [
+    217,
+    385
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": true
+  },
+  "11": {
+   "no phase": [
+    121,
+    1441,
+    1881
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": true
+  },
+  "13": {
+   "no phase": [
+    169,
+    481,
+    793,
+    3289
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  },
+  "17": {
+   "no phase": [
+    289,
+    8177
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  },
+  "19": {
+   "no phase": [
+    361,
+    1729,
+    12673
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  },
+  "23": {
+   "no phase": [
+    529,
+    2553,
+    24817
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  },
+  "29": {
+   "no phase": [
+    841,
+    4089,
+    59305
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  },
+  "31": {
+   "no phase": [
+    961,
+    4681,
+    75361
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  },
+  "37": {
+   "no phase": [
+    1369,
+    6697,
+    147889
+   ],
+   "excluded without phase": true,
+   "excluded with x2y": true,
+   "phase changes an invariant": false
+  }
+ }
+}
