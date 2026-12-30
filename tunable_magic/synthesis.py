@@ -1,4 +1,4 @@
-"""Algorithm 2: circuit for Psi_{f,h,phi}, plus a small state-vector simulator.
+"""Algorithm S1: circuit for Psi_{f,h,phi}, plus a small state-vector simulator.
 
 Gates are tuples:
   ("F", q)             Fourier gate

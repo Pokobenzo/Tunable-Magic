@@ -1,4 +1,4 @@
-"""Algorithm 3 (sparse midpoint evaluation of the Wigner one-norm) and the
+"""Algorithm S2 (sparse midpoint evaluation of the Wigner one-norm) and the
 closed forms used for larger primes.  Mana is log of the one-norm (natural log).
 """
 import math

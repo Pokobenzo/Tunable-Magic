@@ -13,8 +13,8 @@ where `f` and `h` are maps on F_p and `phi` is a phase function. The entanglemen
 | Path | Contents |
 |---|---|
 | `tunable_magic/nullity.py` | Algorithm 1: exact Pauli nullity, split into a support part and a phase part, plus an independent brute-force count |
-| `tunable_magic/synthesis.py` | Algorithm 2: circuit for a cubic phase, gate counts, and a state-vector simulator |
-| `tunable_magic/mana.py` | Algorithm 3: mana from midpoints, the closed forms for the phase x²y, and the negativity at each position |
+| `tunable_magic/synthesis.py` | Algorithm S1: circuit for a cubic phase, gate counts, and a state-vector simulator |
+| `tunable_magic/mana.py` | Algorithm S2: mana from midpoints, the closed forms for the phase x²y, and the negativity at each position |
 | `tunable_magic/local.py` | Four-copy invariants that decide which states cannot be turned into stabilizer states by local unitaries |
 | `tunable_magic/maps.py` | Cyclotomic orthomorphisms, inversion, supports, and phase tables |
 | `tests/` | Numerical checks of the statements in the paper |
