@@ -320,3 +320,8 @@ def test_permutation_gate_clifford_iff_affine():
     for q in tm.permutations_fixing_zero(p):
         inv = np.argsort(q)                                        # P_q Z P_q^dagger has exponent q^{-1}
         assert tm.synthesis.is_affine_map(inv, p) == tm.synthesis.is_affine_map(q, p)
+
+
+def test_quartic_phase_on_linear_support_is_not_local():
+    v = tm.lu_invariant(7, tm.affine(7, 2), lambda x, y: x * x * y * y, ((1, 2, 3, 0), (3, 0, 1, 2), (2, 3, 0, 1)))
+    assert abs(v) == pytest.approx(3 * 7 ** 3) and not tm.is_stabilizer_value(v, 7)
